@@ -22,6 +22,10 @@ Requested custom domain:
 
 - igor-ladeia-freitas.portifolio.site
 
+GitHub Pages custom domain file:
+
+- `CNAME`
+
 Custom domain DNS records required:
 
 - CNAME `igor-ladeia-freitas.portifolio.site` -> `custom-domains.chatgpt.site.`
