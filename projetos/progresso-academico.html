@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Case study for the Academic Progression Platform project by Igor Ladeia de Freitas.">
+  <title>Academic Progression Platform | Igor Ladeia</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="Back to portfolio">
+      <span class="brand-mark">IL</span>
+      <span>Igor Ladeia</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Project navigation">
+      <a href="../index.html#projects" data-i18n="nav.projects">Projects</a>
+      <a href="../index.html#experience" data-i18n="nav.experience">Experience</a>
+      <a href="../index.html#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <button class="language-toggle" type="button" data-language-toggle aria-label="Change language">
+      PT-BR
+    </button>
+  </header>
+
+  <main>
+    <section class="case-hero">
+      <a class="back-link" href="../index.html#projects" data-i18n="case.back">Back to projects</a>
+      <p class="eyebrow" data-i18n="case.eyebrow">Case study</p>
+      <h1 data-i18n="case.title">Academic Progression Platform</h1>
+      <p data-i18n="case.summary">
+        A web platform concept for managing academic progression requests, institutional records, supporting documents and evaluation workflows.
+      </p>
+      <div class="tag-list large" aria-label="Technologies">
+        <span>ASP.NET Core MVC</span>
+        <span>C#</span>
+        <span>Entity Framework Core</span>
+        <span>MySQL</span>
+        <span>Razor Views</span>
+      </div>
+    </section>
+
+    <section class="case-visual" aria-label="Project interface preview">
+      <div class="dashboard-preview">
+        <div class="preview-sidebar">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="preview-main">
+          <div class="preview-header"></div>
+          <div class="preview-cards">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="preview-table">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section case-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="case.context.eyebrow">Context</p>
+        <h2 data-i18n="case.context.title">The problem</h2>
+      </div>
+      <p data-i18n="case.context.copy">
+        Academic progression processes often depend on fragmented documents, manually checked activities and unclear request status. This project proposes a structured system to centralize user data, institutional links, progression levels, activities and evidence documents.
+      </p>
+    </section>
+
+    <section class="section muted case-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="case.solution.eyebrow">Solution</p>
+        <h2 data-i18n="case.solution.title">What the system organizes</h2>
+      </div>
+      <div class="interest-grid">
+        <div>
+          <h3 data-i18n="case.solution.item1.title">User and institutional profile</h3>
+          <p data-i18n="case.solution.item1.copy">Registration, authentication, profile information and institutional bonds connected to academic levels.</p>
+        </div>
+        <div>
+          <h3 data-i18n="case.solution.item2.title">Progression requests</h3>
+          <p data-i18n="case.solution.item2.copy">Request lifecycle with origin level, target level, status, final opinion and review information.</p>
+        </div>
+        <div>
+          <h3 data-i18n="case.solution.item3.title">Activities and documents</h3>
+          <p data-i18n="case.solution.item3.copy">Teaching, research, extension and administrative activities with supporting documents and calculated scores.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section case-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="case.role.eyebrow">My role</p>
+        <h2 data-i18n="case.role.title">Architecture and implementation</h2>
+      </div>
+      <p data-i18n="case.role.copy">
+        I structured the domain model, configured the Entity Framework database context, mapped relationships between users, requests, activities and documents, and implemented initial API endpoints for registration, login and password update using secure password hashing.
+      </p>
+    </section>
+
+    <section class="section muted case-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="case.status.eyebrow">Status</p>
+        <h2 data-i18n="case.status.title">Current stage</h2>
+      </div>
+      <p data-i18n="case.status.copy">
+        The project is in development. The backend domain and database structure are the most advanced parts, while the visual interface and complete user workflow are planned for future iterations.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span data-i18n="footer.copy">© 2026 Igor Ladeia de Freitas. Portfolio for public and non-confidential projects.</span>
+  </footer>
+
+  <script src="../assets/js/i18n.js"></script>
+</body>
+</html>
